@@ -10,7 +10,6 @@
 
 ![Platform](badges/platform.svg)
 ![Method](badges/method.svg)
-![Toggles](badges/toggles.svg)
 ![Saves](badges/saves.svg)
 
 </div>
