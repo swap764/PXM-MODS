@@ -6,9 +6,10 @@
 
 *A complete in-game phone mod menu — money, bikes, parts, moderation, market & more.*
 
-<img src="https://img.shields.io/static/v1?label=platform&message=Android%20arm64-v8a&color=2ea44f&style=flat-square">
-<img src="https://img.shields.io/static/v1?label=method&message=IL2CPP%20native%20hook&color=orange&style=flat-square">
-<img src="https://img.shields.io/static/v1?label=toggles&message=9%20in-game&color=blue&style=flat-square">
+![Platform](https://img.shields.io/static/v1?label=platform&message=Android%20arm64-v8a&color=2ea44f&style=flat-square)
+![Method](https://img.shields.io/static/v1?label=method&message=IL2CPP%20native%20hook&color=orange&style=flat-square)
+![Toggles](https://img.shields.io/static/v1?label=toggles&message=9%20in-game&color=blue&style=flat-square)
+![Saves](https://img.shields.io/static/v1?label=saves&message=persistent&color=purple&style=flat-square)
 
 </div>
 
