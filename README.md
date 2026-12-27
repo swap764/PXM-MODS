@@ -5,7 +5,7 @@
 ### LIB MODDING STUFF 👾
 
 *A complete in-game phone mod menu — money, bikes, parts, moderation, market & more.*
-
+![](badges/icon.svg)
 ![PXM MODS](badges/pxm.svg)
 
 ![Platform](badges/platform.svg)
