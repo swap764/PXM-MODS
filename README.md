@@ -7,7 +7,6 @@
 *A complete in-game phone mod menu — money, bikes, parts, moderation, market & more.*
 
 ![Platform](https://img.shields.io/badge/platform-Android%20arm64--v8a-green)
-![Game](https://img.shields.io/badge/game-TORQ%200.32-blue)
 ![Method](https://img.shields.io/badge/method-IL2CPP%20native%20hook-orange)
 ![Toggles](https://img.shields.io/badge/toggles-9%20in--game-success)
 
